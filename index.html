@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clasificador de Diagnóstico Mamario</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Clasificación de Diagnóstico Celular</h1>
+      <p>Modelo de Regresión Logística • 27 variables seleccionadas (~98.25% accuracy)</p>
+    </header>
+
+    <div class="toolbar">
+      <button type="button" class="btn-sample-b" id="btn-b">Cargar ejemplo Benigno (B)</button>
+      <button type="button" class="btn-sample-m" id="btn-m">Cargar ejemplo Maligno (M)</button>
+      <button type="button" class="btn-clear" id="btn-clear">Limpiar campos</button>
+    </div>
+
+    <form id="form-diagnostico">
+      <div class="card">
+        <h3 class="section-title">1. Valores Promedio (Mean)</h3>
+        <div class="grid" id="grupo-mean"></div>
+      </div>
+
+      <div class="card">
+        <h3 class="section-title">2. Error Estándar (SE)</h3>
+        <div class="grid" id="grupo-se"></div>
+      </div>
+
+      <div class="card">
+        <h3 class="section-title">3. Peor Valor Registrado (Worst)</h3>
+        <div class="grid" id="grupo-worst"></div>
+        <button type="submit" class="btn-predict">Predecir Diagnóstico</button>
+      </div>
+    </form>
+
+    <div id="resultado" class="result-box">
+      <h2 id="res-titulo"></h2>
+      <p id="res-detalle"></p>
+      <div class="probs">
+        <span id="prob-b"></span>
+        <span id="prob-m"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
