@@ -167,7 +167,7 @@ function renderizarCampos() {
       const div = document.createElement('div');
       div.className = 'field';
       div.innerHTML = `
-        <label for="${col}">${col}</label>
+        <label for="${col}">${ETIQUETAS[col] || col}</label>
         <input type="number" step="any" id="${col}" name="${col}" required />
       `;
       contenedor.appendChild(div);
@@ -187,6 +187,37 @@ function limpiarFormulario() {
   document.getElementById('form-diagnostico').reset();
   document.getElementById('resultado').className = 'result-box';
 }
+// Etiquetas en español para mostrar al usuario (las claves internas no cambian)
+const ETIQUETAS = {
+  "radius_mean": "Radio promedio",
+  "perimeter_mean": "Perímetro promedio",
+  "smoothness_mean": "Suavidad promedio",
+  "compactness_mean": "Compacidad promedio",
+  "concave points_mean": "Puntos cóncavos promedio",
+  "symmetry_mean": "Simetría promedio",
+  "fractal_dimension_mean": "Dimensión fractal promedio",
+  "radius_se": "Error estándar del radio",
+  "texture_se": "Error estándar de la textura",
+  "perimeter_se": "Error estándar del perímetro",
+  "area_se": "Error estándar del área",
+  "smoothness_se": "Error estándar de la suavidad",
+  "compactness_se": "Error estándar de la compacidad",
+  "concavity_se": "Error estándar de la concavidad",
+  "concave points_se": "Error estándar de los puntos cóncavos",
+  "symmetry_se": "Error estándar de la simetría",
+  "fractal_dimension_se": "Error estándar de la dimensión fractal",
+  "radius_worst": "Peor valor del radio",
+  "texture_worst": "Peor valor de la textura",
+  "perimeter_worst": "Peor valor del perímetro",
+  "area_worst": "Peor valor del área",
+  "smoothness_worst": "Peor valor de la suavidad",
+  "compactness_worst": "Peor valor de la compacidad",
+  "concavity_worst": "Peor valor de la concavidad",
+  "concave points_worst": "Peor valor de los puntos cóncavos",
+  "symmetry_worst": "Peor valor de la simetría",
+  "fractal_dimension_worst": "Peor valor de la dimensión fractal"
+};
+
 
 function predecirLogisticRegression(valoresUsuario) {
   let z = MODELO.intercepto;
