@@ -22,16 +22,19 @@
     <form id="form-diagnostico">
       <div class="card">
         <h3 class="section-title">1. Valores Promedio</h3>
+        <p style="margin: -0.6rem 0 1rem; color: var(--muted); font-size: 0.9rem;">Promedio de cada característica entre todos los núcleos de la imagen; describe el núcleo típico de la muestra.</p>
         <div class="grid" id="grupo-mean"></div>
       </div>
 
       <div class="card">
         <h3 class="section-title">2. Error Estándar</h3>
+        <p style="margin: -0.6rem 0 1rem; color: var(--muted); font-size: 0.9rem;">Qué tanto varían las medidas entre los núcleos; un valor alto indica núcleos muy diferentes entre sí.</p>
         <div class="grid" id="grupo-se"></div>
       </div>
 
       <div class="card">
         <h3 class="section-title">3. Peor Valor Registrado</h3>
+        <p style="margin: -0.6rem 0 1rem; color: var(--muted); font-size: 0.9rem;">Promedio de los tres valores más extremos de cada característica; representa los núcleos más anormales de la muestra.</p>
         <div class="grid" id="grupo-worst"></div>
         <button type="submit" class="btn-predict">Predecir Diagnóstico</button>
       </div>
