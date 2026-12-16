@@ -13,6 +13,11 @@
       <p>Modelo de Regresión Logística • 27 variables seleccionadas (~98.25% de precisión)</p>
     </header>
 
+    <div style="background: rgba(255, 255, 255, 0.7); border: 1px solid var(--border); border-radius: 16px; padding: 1rem 1.25rem; margin-bottom: 1.5rem; text-align: left;">
+      <h2 style="margin: 0 0 0.5rem; font-size: 1rem; color: var(--accent);">¿Qué significan estos valores?</h2>
+      <p style="margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.6;">Cada muestra viene de una imagen de células. Se miden los núcleos de las células (su tamaño, forma y textura) y cada medida se resume en tres números: el promedio, que describe el núcleo típico; el error estándar, que indica qué tanto se diferencian los núcleos entre sí; y el peor valor, que representa los núcleos más anormales. Con esos valores, el modelo estima si el diagnóstico es benigno o maligno.</p>
+    </div>
+
     <div class="toolbar">
       <button type="button" class="btn-sample-b" id="btn-b">Cargar Benigno (B)</button>
       <button type="button" class="btn-sample-m" id="btn-m">Cargar Maligno (M)</button>
